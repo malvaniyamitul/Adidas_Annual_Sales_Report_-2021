@@ -4,26 +4,6 @@
 
 This project analyzes Adidas sales performance across different regions, product categories, retailers, and sales channels. The goal is to uncover key business insights that help understand revenue drivers, profitability patterns, and customer purchasing behavior.
 
-🎯 Business Questions
-
-This project aims to answer the following key business questions:
-
-What are the monthly sales and profit trends over time?
-
-How do sales and profit vary by product category?
-
-How do Men and Women segments perform across different product categories?
-
-Which regions generate the highest sales, including city and state level performance?
-
-Which retailers contribute the most to total sales revenue?
-
-How do different sales methods (Online, In-store, Outlet) impact sales performance?
-
-Which product categories generate the highest profitability?
-
-What seasonal patterns can be observed in sales and profit?
-
 
 
 📈 Key Metrics
