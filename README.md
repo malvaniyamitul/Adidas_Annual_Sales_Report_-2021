@@ -4,6 +4,27 @@
 
 This project analyzes Adidas sales performance across different regions, product categories, retailers, and sales channels. The goal is to uncover key business insights that help understand revenue drivers, profitability patterns, and customer purchasing behavior.
 
+🎯 Business Questions
+
+This project aims to answer the following key business questions:
+
+What are the monthly sales and profit trends over time?
+
+How do sales and profit vary by product category?
+
+How do Men and Women segments perform across different product categories?
+
+Which regions generate the highest sales, including city and state level performance?
+
+Which retailers contribute the most to total sales revenue?
+
+How do different sales methods (Online, In-store, Outlet) impact sales performance?
+
+Which product categories generate the highest profitability?
+
+What seasonal patterns can be observed in sales and profit?
+
+
 📈 Key Metrics
 
 Total Sales - $896.6M
@@ -17,7 +38,7 @@ Average Profit Margin - 39%
 
 📊 Business Insights
 
-🛍 Product Category Insights 
+🛍 Product Category Insights :-
 
 Street Footwear - Highest sales volume
 Highest sales volume
@@ -39,7 +60,7 @@ Launch limited-edition sneaker drops
 Increase inventory allocation for high-demand footwear
 
 
-🏪 Sales Channel Performance
+🏪 Sales Channel Performance :-
 
 Adidas uses a multi-channel retail strategy including:
 
@@ -65,17 +86,11 @@ Integrate omnichannel retail strategy
 
 strategy
 
-👥 Gender-Based Sales Insights
+👥 Gender-Based Sales Insights :-
 
 The dataset segments products by Gender Type, allowing analysis of purchasing patterns.
 
-Gender Segments
-
-Men
-
-Women
-
-Women Segment
+Women Segment :-
 
 Strong performance in:
 
@@ -93,9 +108,9 @@ Launch women-focused marketing campaigns
 
 Increase variety in lifestyle footwear
 
-Men Segment
+Men Segment :-
 
-High sales in:
+High sales in:-
 
 Athletic footwear
 
@@ -112,7 +127,7 @@ Collaborate with athletes and sports influencers
 Introduce high-performance footwear models
 
 
-📅 Monthly Sales and Profit Trend
+📅 Monthly Sales and Profit Trend :-
 
 Analyzing sales and profit trends helps identify seasonality and growth patterns.
 
@@ -140,9 +155,8 @@ End-of-year retail demand
 
 January – March shows relatively lower demand, which is common after holiday spending.
 
-.
 
-🌍 Regional Sales Performance
+🌍 Regional Sales Performance :-
 
 
 Key Insights
