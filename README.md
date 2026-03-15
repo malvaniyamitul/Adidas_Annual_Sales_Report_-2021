@@ -25,6 +25,7 @@ Which product categories generate the highest profitability?
 What seasonal patterns can be observed in sales and profit?
 
 
+
 📈 Key Metrics
 
 Total Sales - $896.6M
@@ -34,6 +35,7 @@ Total Profit - $351.2M
 Total Units Sold - 1.99M units
 
 Average Profit Margin - 39%
+
 
 
 📊 Business Insights
@@ -60,6 +62,7 @@ Launch limited-edition sneaker drops
 Increase inventory allocation for high-demand footwear
 
 
+
 🏪 Sales Channel Performance :-
 
 Adidas uses a multi-channel retail strategy including:
@@ -84,7 +87,7 @@ Improve digital shopping experience
 
 Integrate omnichannel retail strategy
 
-strategy
+
 
 👥 Gender-Based Sales Insights :-
 
@@ -127,6 +130,7 @@ Collaborate with athletes and sports influencers
 Introduce high-performance footwear models
 
 
+
 📅 Monthly Sales and Profit Trend :-
 
 Analyzing sales and profit trends helps identify seasonality and growth patterns.
@@ -156,6 +160,7 @@ End-of-year retail demand
 January – March shows relatively lower demand, which is common after holiday spending.
 
 
+
 🌍 Regional Sales Performance :-
 
 
@@ -173,6 +178,7 @@ Increase marketing and inventory investment in high-performing regions.
 
 Explore market penetration strategies in lower-performing regions.
 
+
 🚀 Project Value for Business
 
 This analysis helps businesses:
@@ -188,6 +194,8 @@ Improve sales channel strategy
 Plan seasonal marketing campaigns
 
 insights
+
+
 
 🎯 Conclusion
 
