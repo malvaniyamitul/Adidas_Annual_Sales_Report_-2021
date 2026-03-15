@@ -2,7 +2,7 @@
 
 📊 Project Overview
 
-This project analyzes Adidas sales performance across different regions, product categories, retailers, and sales channels. The goal is to uncover key business insights that help understand revenue drivers, profitability patterns, and customer purchasing behavior.
+This project analyzes Adidas sales performance across different regions, product categories, retailers,Gander  Base,sales method and sales channels. The goal is to uncover key business insights that help understand revenue drivers, profitability patterns, and customer purchasing behavior.
 
 
 
